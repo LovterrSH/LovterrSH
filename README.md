@@ -59,6 +59,6 @@ Open for web project inquiries — backend APIs, microservices, or occasional fu
 
 ```bash
 $ whoami
-LovterrSH (Rifqi Kamaluddin) — Jakarta, Indonesia (UTC+7)
+LovterrSH (Rifqi Kamaluddin) — Indonesia (UTC+7)
 $ mail -s "Web / Backend Inquiry" rifqikamaluddin11@gmail.com
 ```

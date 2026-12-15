@@ -49,7 +49,7 @@
   <text x="783" y="33" class="mono" font-size="11" fill="#34d399" font-weight="600">WORKING // ID</text>
 
   <!-- Main Content -->
-  <text x="40" y="76" class="mono" font-size="12" fill="#34d399">[ ok ] connected · Jakarta, Indonesia (On-Site · UTC+7)</text>
+  <text x="40" y="76" class="mono" font-size="12" fill="#34d399">[ ok ] connected · Indonesia (On-Site · UTC+7)</text>
 
   <!-- Hero Title + Blinking Block Cursor -->
   <text x="40" y="124" class="mono" font-size="38" font-weight="800" fill="#38bdf8">&gt;</text>
