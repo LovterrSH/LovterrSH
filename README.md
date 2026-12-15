@@ -49,7 +49,6 @@ Outside work hours, I compete in international Capture The Flag competitions as 
 | [Platypwn 2026](https://ctftime.org/event/3082) | 2026 | **#42** | `5,425` | `16.585` | `PWN` `WEB` `REV` `CRYPTO` |
 | [GlacierCTF 2026](https://ctftime.org/event/3337) | 2026 | **#69** | `1,150` | `40.436` | `CRYPTO` `WEB` `PWN` `REV` |
 | **ARA 7.0 CTF (ITS)** | 2026 | **FINALIST** | — | — | `CRYPTO` `WEB` `PWN` `REV` `FORENSICS` |
-| **LakeCTF 2026 (EPFL)** | 2026 | **COMPETED** | — | — | `CRYPTO` `WEB` `PWN` `REV` `MISC` |
 
 ---
 
