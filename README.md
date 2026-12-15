@@ -3,18 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://ctftime.org/team/305909">
-    <img src="https://img.shields.io/badge/CTFtime-kumapens_%2314_ID-0a0d13?style=flat-square&labelColor=10151f&color=38bdf8" alt="CTFtime kumapens" />
-  </a>
-  <a href="https://osu.ppy.sh/users/26515778">
-    <img src="https://img.shields.io/badge/osu!mania_4K-%23152_ID_%C2%B7_11,061pp-0a0d13?style=flat-square&labelColor=10151f&color=34d399" alt="osu!mania 4K" />
-  </a>
-  <a href="https://www.roblox.com/users/1991932798/profile">
-    <img src="https://img.shields.io/badge/Roblox-Lovter_(%40bang__nicee)-0a0d13?style=flat-square&labelColor=10151f&color=818cf8" alt="Roblox Profile" />
-  </a>
-  <a href="mailto:rifqikamaluddin11@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rifqikamaluddin11%40gmail.com-0a0d13?style=flat-square&labelColor=10151f&color=222c3e" alt="Email" />
-  </a>
+  <a href="https://ctftime.org/team/305909"><img src="https://img.shields.io/badge/CTFtime-kumapens_%2314_ID-0a0d13?style=flat-square&labelColor=10151f&color=38bdf8" alt="CTFtime kumapens" /></a>
+  <a href="https://osu.ppy.sh/users/26515778"><img src="https://img.shields.io/badge/osu!mania_4K-%23152_ID_%C2%B7_11,061pp-0a0d13?style=flat-square&labelColor=10151f&color=34d399" alt="osu!mania 4K" /></a>
+  <a href="https://www.roblox.com/users/1991932798/profile"><img src="https://img.shields.io/badge/Roblox-Lovter_(%40bang__nicee)-0a0d13?style=flat-square&labelColor=10151f&color=818cf8" alt="Roblox Profile" /></a>
+  <a href="mailto:rifqikamaluddin11@gmail.com"><img src="https://img.shields.io/badge/Email-rifqikamaluddin11%40gmail.com-0a0d13?style=flat-square&labelColor=10151f&color=222c3e" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Discord-lovterr-0a0d13?style=flat-square&labelColor=10151f&color=222c3e" alt="Discord lovterr" />
 </p>
 
