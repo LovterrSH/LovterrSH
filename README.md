@@ -28,7 +28,7 @@ Outside work hours, I compete in international Capture The Flag competitions as 
 
 | IDX | PROJECT | STACK | STATUS | LINK |
 | :--- | :--- | :--- | :--- | :--- |
-| `#01` | **CodeLabs Indonesia — Production Systems** | `Go` `TypeScript` `Node.js` `PHP` `Docker` `PostgreSQL` | `CURRENTLY WORKING` | Private |
+| `#01` | **Production Microservices Suite** | `Go` `TypeScript` `Node.js` `PHP` `Docker` `PostgreSQL` | `CURRENTLY WORKING` | Private |
 | `#02` | **Trava** — Travel App + Go API | `Go` `Dart` `Flutter` `REST` | `OPEN SOURCE` | [Trava-be](https://github.com/LovterrSH/Trava-be) · [Trava](https://github.com/LovterrSH/Trava) |
 | `#03` | **StockGo** — Inventory API + Android | `TypeScript` `Node.js` `Kotlin` `Android` | `OPEN SOURCE` | [stockgo-be](https://github.com/LovterrSH/stockgo-be) · [StockGo](https://github.com/LovterrSH/StockGo) |
 | `#04` | **Ventra** — Express + Drizzle API | `TypeScript` `Express` `Drizzle ORM` | `OPEN SOURCE` | [ventra_be](https://github.com/LovterrSH/ventra_be) |
