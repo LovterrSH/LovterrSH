@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="LovterrSH Neofetch Telemetry">
+  <defs>
+    <pattern id="dotGrid2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#94b2d8" fill-opacity="0.14" />
+    </pattern>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="310" rx="4" fill="#0a0d13" />
+  <rect x="0" y="0" width="900" height="310" rx="4" fill="url(#dotGrid2)" />
+
+  <!-- Left Pane: neofetch -->
+  <rect x="14" y="14" width="530" height="282" rx="3" fill="#10151f" stroke="#222c3e" stroke-width="1.2" />
+  <rect x="14" y="14" width="530" height="30" rx="3" fill="#070a0f" />
+  <line x1="14" y1="44" x2="544" y2="44" stroke="#222c3e" stroke-width="1" />
+  <rect x="24" y="21" width="44" height="16" rx="2" fill="#38bdf8" />
+  <text x="46" y="32.5" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#05131f">INFO</text>
+  <text x="78" y="32.5" class="mono" font-size="11.5" fill="#38bdf8" font-weight="700">$</text>
+  <text x="92" y="32.5" class="mono" font-size="11.5" fill="#93a7c3">neofetch --lovterrsh</text>
+
+  <!-- Key-Value Telemetry -->
+  <text x="30" y="72" class="mono" font-size="13" font-weight="800" fill="#34d399">lovter</text>
+  <text x="78" y="72" class="mono" font-size="13" fill="#617694">@</text>
+  <text x="87" y="72" class="mono" font-size="13" font-weight="800" fill="#38bdf8">lovterrsh</text>
+  <text x="30" y="88" class="mono" font-size="11.5" fill="#222c3e">------------------------------------------------</text>
+
+  <text x="30" y="110" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">WORK     </text>
+  <text x="108" y="110" class="mono" font-size="11.5" fill="#34d399">Currently Working @ CodeLabs Indonesia</text>
+
+  <text x="30" y="132" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">ROLE     </text>
+  <text x="108" y="132" class="mono" font-size="11.5" fill="#e4eef9">Backend Engineer (occasionally Full-Stack)</text>
+
+  <text x="30" y="154" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">CORE     </text>
+  <text x="108" y="154" class="mono" font-size="11.5" fill="#e4eef9">Go · TypeScript · Node.js · PHP · Docker</text>
+
+  <text x="30" y="176" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">CTF      </text>
+  <text x="108" y="176" class="mono" font-size="11.5" fill="#e5c07b">Lovter @ kumapens (#14 ID · #515 Global)</text>
+
+  <text x="30" y="198" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">OSU! 4K  </text>
+  <text x="108" y="198" class="mono" font-size="11.5" fill="#e4eef9">#152 ID · #5,097 Global · 11,061 pp (96.92%)</text>
+
+  <text x="30" y="220" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">ROBLOX   </text>
+  <text x="108" y="220" class="mono" font-size="11.5" fill="#93a7c3">Lovter (@bang_nicee) · ID #1991932798</text>
+
+  <text x="30" y="242" class="mono" font-size="11.5" fill="#5cd0ff" font-weight="700">ENV      </text>
+  <text x="108" y="242" class="mono" font-size="11.5" fill="#93a7c3">Arch Linux · Hyprland · fish · Jakarta (UTC+7)</text>
+
+  <!-- Palette Color Swatches -->
+  <rect x="30" y="262" width="22" height="12" rx="1" fill="#0a0d13" stroke="#222c3e" />
+  <rect x="58" y="262" width="22" height="12" rx="1" fill="#38bdf8" />
+  <rect x="86" y="262" width="22" height="12" rx="1" fill="#34d399" />
+  <rect x="114" y="262" width="22" height="12" rx="1" fill="#e5c07b" />
+  <rect x="142" y="262" width="22" height="12" rx="1" fill="#818cf8" />
+  <rect x="170" y="262" width="22" height="12" rx="1" fill="#c084fc" />
+  <rect x="198" y="262" width="22" height="12" rx="1" fill="#e4eef9" />
+
+  <!-- Right Pane: Stack Utilization Bars -->
+  <rect x="558" y="14" width="328" height="282" rx="3" fill="#10151f" stroke="#222c3e" stroke-width="1.2" />
+  <rect x="558" y="14" width="328" height="30" rx="3" fill="#070a0f" />
+  <line x1="558" y1="44" x2="886" y2="44" stroke="#222c3e" stroke-width="1" />
+  <rect x="568" y="21" width="48" height="16" rx="2" fill="#38bdf8" />
+  <text x="592" y="32.5" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#05131f">STACK</text>
+  <text x="626" y="32.5" class="mono" font-size="11.5" fill="#38bdf8" font-weight="700">$</text>
+  <text x="640" y="32.5" class="mono" font-size="11.5" fill="#93a7c3">./metrics --bars</text>
+
+  <!-- Row 1: GO / BACKEND 88% (9/10) -->
+  <text x="574" y="76" class="mono" font-size="11" fill="#e4eef9">GO / BACKEND</text>
+  <text x="870" y="76" text-anchor="end" class="mono" font-size="11" fill="#5cd0ff">88%</text>
+  <g transform="translate(574, 84)">
+    <rect x="0" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="30" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="60" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="90" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="120" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="150" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="180" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="210" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="240" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="270" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+  </g>
+
+  <!-- Row 2: TYPESCRIPT / NODE 86% (9/10) -->
+  <text x="574" y="116" class="mono" font-size="11" fill="#e4eef9">TYPESCRIPT / NODE</text>
+  <text x="870" y="116" text-anchor="end" class="mono" font-size="11" fill="#5cd0ff">86%</text>
+  <g transform="translate(574, 124)">
+    <rect x="0" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="30" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="60" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="90" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="120" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="150" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="180" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="210" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="240" y="0" width="26" height="9" rx="1" fill="#38bdf8" />
+    <rect x="270" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+  </g>
+
+  <!-- Row 3: PHP / LARAVEL 78% (8/10) -->
+  <text x="574" y="156" class="mono" font-size="11" fill="#e4eef9">PHP / LARAVEL</text>
+  <text x="870" y="156" text-anchor="end" class="mono" font-size="11" fill="#e5c07b">78%</text>
+  <g transform="translate(574, 164)">
+    <rect x="0" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="30" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="60" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="90" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="120" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="150" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="180" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="210" y="0" width="26" height="9" rx="1" fill="#e5c07b" />
+    <rect x="240" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+    <rect x="270" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+  </g>
+
+  <!-- Row 4: CTF / SECURITY 76% (8/10) -->
+  <text x="574" y="196" class="mono" font-size="11" fill="#e4eef9">CTF / SECURITY</text>
+  <text x="870" y="196" text-anchor="end" class="mono" font-size="11" fill="#34d399">76%</text>
+  <g transform="translate(574, 204)">
+    <rect x="0" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="30" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="60" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="90" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="120" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="150" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="180" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="210" y="0" width="26" height="9" rx="1" fill="#34d399" />
+    <rect x="240" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+    <rect x="270" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+  </g>
+
+  <!-- Row 5: REACT / FULL-STACK 74% (7/10) -->
+  <text x="574" y="236" class="mono" font-size="11" fill="#e4eef9">REACT / FULL-STACK</text>
+  <text x="870" y="236" text-anchor="end" class="mono" font-size="11" fill="#818cf8">74%</text>
+  <g transform="translate(574, 244)">
+    <rect x="0" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="30" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="60" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="90" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="120" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="150" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="180" y="0" width="26" height="9" rx="1" fill="#818cf8" />
+    <rect x="210" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+    <rect x="240" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+    <rect x="270" y="0" width="26" height="9" rx="1" fill="#1b2434" />
+  </g>
+
+  <text x="574" y="279" class="mono" font-size="10" fill="#617694">ALSO: KOTLIN · FLUTTER/DART · POSTGRES · DOCKER</text>
+</svg>
