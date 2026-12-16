@@ -41,14 +41,17 @@ Outside work hours, I compete in international Capture The Flag competitions as 
 
 > Team **[kumapens](https://ctftime.org/team/305909)** · Player **[Lovter](https://ctftime.org/user/210031)** · **#14 Indonesia** · **#515 Global** · **173.097 rating pts**
 
-| EVENT | YEAR | PLACE | CTF PTS | RATING | CATEGORIES |
+| EVENT | DATE | PLACE | CTF PTS | RATING | CATEGORIES |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| [RedReaper CTF](https://ctftime.org/event/3502) | 2026 | **#23** | `5,010` | `17.768` | `CRYPTO` `WEB` `REV` `MISC` |
-| [Crate-CTF 2026](https://ctftime.org/event/3336) | 2026 | **#31** | `3,920` | `38.194` | `CRYPTO` `WEB` `FORENSICS` `PWN` |
-| [niteCTF 2026](https://ctftime.org/event/3367) | 2026 | **#36** | `2,800` | `41.562` | `PWN` `CRYPTO` `WEB` `KOTH` `WEB3` |
-| [Platypwn 2026](https://ctftime.org/event/3082) | 2026 | **#42** | `5,425` | `16.585` | `PWN` `WEB` `REV` `CRYPTO` |
-| [GlacierCTF 2026](https://ctftime.org/event/3337) | 2026 | **#69** | `1,150` | `40.436` | `CRYPTO` `WEB` `PWN` `REV` |
-| **ARA 7.0 CTF (ITS)** | 2026 | **FINALIST** | — | — | `CRYPTO` `WEB` `PWN` `REV` `FORENSICS` |
+| [niteCTF 2026](https://ctftime.org/event/3367) | Dec 11–13, 2026 | **#36** | `2,800` | `41.562` | `PWN` `CRYPTO` `WEB` `KOTH` `WEB3` |
+| [TUCTF 2026](https://ctftime.org/event/3518) | Dec 4–6, 2026 | **#95** | `1,020` | `12.272` | `WEB` `CRYPTO` `REV` `MISC` |
+| [RedReaper CTF](https://ctftime.org/event/3502) | Nov 27, 2026 | **#23** | `5,010` | `17.768` | `CRYPTO` `WEB` `REV` `MISC` |
+| [Crate-CTF 2026](https://ctftime.org/event/3336) | Nov 21, 2026 | **#31** | `3,920` | `38.194` | `CRYPTO` `WEB` `FORENSICS` `PWN` |
+| [GlacierCTF 2026](https://ctftime.org/event/3337) | Nov 20–21, 2026 | **#69** | `1,150` | `40.436` | `CRYPTO` `WEB` `PWN` `REV` |
+| [Platypwn 2026](https://ctftime.org/event/3082) | Nov 13–14, 2026 | **#42** | `5,425` | `16.585` | `PWN` `WEB` `REV` `CRYPTO` |
+| [Securinets CTF Quals 2026](https://ctftime.org/event/3364) | Oct 17–18, 2026 | **#222** | `556` | `5.412` | `WEB` `CRYPTO` `MISC` |
+| [THCon 2K26 CTF](https://ctftime.org/event/3186) | May 7–8, 2026 | **#337** | `200` | `0.870` | `WEB` `MISC` |
+| **ARA 7.0 CTF (ITS)** | Feb–Mar 2026 | **FINALIST** | — | — | `CRYPTO` `WEB` `PWN` `REV` `FORENSICS` |
 
 ---
 
